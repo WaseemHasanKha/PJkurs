@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kalorien-Rechner</title>
+</head>
+<body>
+  <h1>🏋️ Kalorien-Rechner</h1>
+
+  <h2>1. Basisdaten</h2>
+  <label>Geschlecht:</label><br />
+  <select id="gender">
+    <option value="male">Männlich</option>
+    <option value="female">Weiblich</option>
+  </select><br /><br />
+
+  <label>Alter:</label><br />
+  <input type="number" id="age" value="25"><br /><br />
+
+  <label>Gewicht (kg):</label><br />
+  <input type="number" id="weight" value="80" step="0.1"><br /><br />
+
+  <label>Größe (cm):</label><br />
+  <input type="number" id="height" value="180"><br /><br />
+
+  <label>Aktivitätslevel:</label><br />
+  <select id="activity">
+    <option value="1.2">Wenig Bewegung</option>
+    <option value="1.375">Leicht aktiv</option>
+    <option value="1.55" selected>Mäßig aktiv</option>
+    <option value="1.725">Sehr aktiv</option>
+    <option value="1.9">Extrem aktiv</option>
+  </select><br /><br />
+
+  <label>Ziel:</label><br />
+  <select id="goal">
+    <option value="maintain">Gewicht halten</option>
+    <option value="lose_slow">Abnehmen langsam (-300)</option>
+    <option value="lose_fast">Abnehmen schnell (-500)</option>
+    <option value="gain">Muskelaufbau (+300)</option>
+  </select>
+
+  <hr>
+
+  <h2>2. Training heute</h2>
+  <label>Krafttraining (Min):</label><br />
+  <input type="number" id="strengthMinutes" value="60"><br /><br />
+
+  <label>Intensität:</label><br />
+  <select id="strengthIntensity">
+    <option value="light">Leicht</option>
+    <option value="moderate" selected>Mittel</option>
+    <option value="hard">Hart</option>
+  </select><br /><br />
+
+  <label>Schritte:</label><br />
+  <input type="number" id="steps" value="8000"><br /><br />
+
+  <label>Laufen (km):</label><br />
+  <input type="number" id="runKm" value="0" step="0.1"><br /><br />
+
+  <label>Lauf-Tempo:</label><br />
+  <select id="runIntensity">
+    <option value="0.8">Langsam</option>
+    <option value="1.0" selected>Mittel</option>
+    <option value="1.2">Schnell</option>
+  </select><br /><br />
+
+  <h3>Übungen (nur Volumen)</h3>
+  <table border="1" id="exercisesTable" style="font-size:12px">
+    <tr><th>Übung</th><th>Sätze</th><th>Wdh</th><th>Gewicht</th><th>Volumen</th></tr>
+    <tr><td>Brustpresse liegend</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="10"></td><td><input type="number" class="weight" value="60" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Brustpresse sitzend</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="50" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Trizeps Pushdown</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="30" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Breites Rudern</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="10"></td><td><input type="number" class="weight" value="60" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Enges Rudern</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="40" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Latzug</td><td><input type="number" class="sets" value="4"></td><td><input type="number" class="reps" value="10"></td><td><input type="number" class="weight" value="70" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Bizeps Curls</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="15" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Preacher Curls</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="20" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Pull-ups</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="8"></td><td><input type="number" class="weight" value="0"></td><td class="volume">-</td></tr>
+    <tr><td>Dips</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="10"></td><td><input type="number" class="weight" value="0"></td><td class="volume">-</td></tr>
+    <tr><td>Squat Maschine</td><td><input type="number" class="sets" value="4"></td><td><input type="number" class="reps" value="10"></td><td><input type="number" class="weight" value="100" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Beinpresse</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="150" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Beinbeuger</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="40" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Kniebeuger</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="50" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Wadenheben</td><td><input type="number" class="sets" value="4"></td><td><input type="number" class="reps" value="15"></td><td><input type="number" class="weight" value="80" step="2.5"></td><td class="volume">-</td></tr>
+    <tr><td>Seitheben</td><td><input type="number" class="sets" value="3"></td><td><input type="number" class="reps" value="12"></td><td><input type="number" class="weight" value="15" step="2.5"></td><td class="volume">-</td></tr>
+  </table><br>
+
+  <hr>
+  <button onclick="calculateAll()" style="font-size:18px; padding:10px">BERECHNE</button>
+  <div id="output" style="margin-top:20px; padding:20px; border:2px solid #333; background:#f9f9f9"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
